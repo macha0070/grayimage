@@ -12,6 +12,9 @@
 
 ### 2.1. Basic Processing: Grayscale & Binarization (基本処理: グレースケールと2値化)
 * **Outputs (出力例):** `out001.jpg`, `out002.jpg`, `out003.jpg`
+  
+  <img src="./out001.jpg" width="30%" /> <img src="./out002.jpg" width="30%" /> <img src="./out003.jpg" width="30%" />
+
 * **Analysis (分析):** 
   * Converted to black-and-white images by setting chroma (Cb, Cr) signals to 128, leaving only luminance (Y).
     (色差信号に128を代入し、輝度情報のみを持つ白黒画像に変換しました。)
@@ -20,6 +23,9 @@
 
 ### 2.2. Simple Edge Detection: Vertical & Horizontal (単純エッジ抽出: 縦方向・横方向)
 * **Outputs (出力例):** `outtate001.jpg` (Vertical/縦), `outyoko2001.jpg` (Horizontal/横)
+  
+  <img src="./outtate001.jpg" width="45%" /> <img src="./outyoko2001.jpg" width="45%" />
+
 * **Analysis (分析):**
   * Vertical filters highlight horizontally continuous edges, while horizontal filters highlight vertically continuous edges.
     (縦フィルタは横方向に連続するエッジを強調し、横フィルタは縦方向に連続するエッジを強調します。)
@@ -28,6 +34,9 @@
 
 ### 2.3. Sobel Filter (ソーベルフィルタ)
 * **Outputs (出力例):** `outSOBELtate001.jpg`, `outSOBELyoko001.jpg`
+  
+  <img src="./outSOBELtate001.jpg" width="45%" /> <img src="./outSOBELyoko001.jpg" width="45%" />
+
 * **Analysis (分析):**
   * Applies smoothing in orthogonal directions alongside the first derivative.
     (一次微分と合わせて直交方向への平滑化を行います。)
@@ -36,6 +45,9 @@
 
 ### 2.4. Multi-directional Edge Detection: 4-way & 8-way (多方向エッジ抽出: 4方向・8方向)
 * **Outputs (出力例):** `out4houkou001.jpg`, `out8houkou001.jpg`
+  
+  <img src="./out4houkou001.jpg" width="45%" /> <img src="./out8houkou001.jpg" width="45%" />
+
 * **Analysis (分析):**
   * **4-Way Filter (4方向):** Extracts edges along the X/Y axes by calculating differences with surrounding top/bottom/left/right pixels.
     (上下左右のピクセルとの差分により、XY軸方向のエッジを同時に抽出しました。)
